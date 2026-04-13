@@ -1,0 +1,36 @@
+GET http://localhost:8888/api/customers
+
+###
+
+GET http://localhost:8888/api/customers?withAdresses=true
+
+###
+
+GET http://localhost:8888/api/customers/1
+
+###
+
+GET http://localhost:8888/api/timebills/13
+###
+
+POST http://localhost:8888/api/timebills
+Content-Type: application/json
+
+{
+  "hours": 8,
+  "billingRate": 100,
+  "date": "2024-06-01T00:00:00Z",
+  "workPerformed": "Development work for project X",
+  "customerId": 1,
+  "employeeId": 1
+}
+
+###
+
+GET http://localhost:8888/api/timebill/1
+###
+
+GET http://localhost:8888/api/customers/2/timebills
+###
+
+GET http://localhost:8888/api/customers/1/timebills/10

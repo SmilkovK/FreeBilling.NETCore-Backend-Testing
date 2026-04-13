@@ -1,0 +1,24 @@
+﻿@page
+@model FreeBilling_PluralSight._10_.Pages.IndexModel
+@{
+    // var productName = "Free Billing";
+    // throw new InvalidOperationException("Bad things");
+    ViewBag.Title = "Home Page";
+}
+<h1>Free Billing</h1>
+<p>Test </p>
+
+@if(!Model.Customers.Any())
+{
+    <p>No customers</p>
+}
+else
+{
+    @foreach (var customer in Model.Customers)
+    {
+        <ul>
+            <li>@customer.CompanyName</li>
+            <li>@customer.Contact</li>
+        </ul>
+    }
+}
